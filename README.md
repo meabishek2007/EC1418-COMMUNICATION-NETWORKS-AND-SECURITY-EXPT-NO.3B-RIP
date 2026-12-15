@@ -3,14 +3,17 @@
 
 To connect computers in multiple networks using Distance Vector Routing Protocol and to verify the connectivity between computers.
 # EQUIPMENTS REQUIRED:
-
+   1) PC with i3 Processor
+   2) CPT Software 
 
 
 # IP ASSIGNMENT:
+<img width="915" height="225" alt="image" src="https://github.com/user-attachments/assets/36c8aa33-f37c-4454-b849-85dc993aa2e7" />
 
 
 
 # NETWORK DIAGRAM:
+<img width="1600" height="1026" alt="WhatsApp Image 2026-12-09 at 11 05 25 AM" src="https://github.com/user-attachments/assets/31991e88-698b-4523-b877-58e5815a32f7" />
 
 
 # PROCEDURE:
@@ -81,6 +84,7 @@ You can also check connectivity between the PCs on different networks to ensure 
 •	Similarly, you can ping between other PCs (e.g., from PC2 to PC5) to verify network connective
  
 # OUTPUT
+<img width="1600" height="965" alt="WhatsApp Image 2026-12-09 at 11 08 51 AM" src="https://github.com/user-attachments/assets/fb21b052-de31-4315-94f0-fd87b599acc0" />
 
 
 
